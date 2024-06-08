@@ -11,8 +11,7 @@ This is the main wiki and will always be referred to
 
 1. Press R to toggle combat mod(for epic fights mod)
 2. JEI is present on server such that you can search for any recipes.
-3. Keep inventory is disabled.
-4. Progression is based as `iron > diamond> netherite> soul blacksmith> sunken city> pyramid> burning arena> ancient factory`
+3. Keep inventory is disabled but Graves should be functional.
 
 
 `**THIS IS JUST A PROTOTYPE WIKI, NOT ALL INFO/TUTORIAL IS HERE**`
